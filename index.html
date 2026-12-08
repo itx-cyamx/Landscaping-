@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greenline Outdoor Co. | Landscaping</title>
+<meta name="description" content="Professional landscaping, lawn care and outdoor living services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#254b35;--lime:#c5d8a4;--cream:#f5f4ed;--dark:#17251c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark)}
+a{text-decoration:none;color:inherit}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:10}
+.logo{font-weight:700;font-size:20px;letter-spacing:-.7px;color:var(--green)}
+.logo span{color:#8ca86d}
+nav{display:flex;gap:28px;font-size:13px;font-weight:600}
+nav a:hover{color:#78945c}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:14px 22px;border-radius:4px;font-size:12px;font-weight:700;letter-spacing:.4px}
+.btn:hover{background:#3d684b}
+.hero{min-height:650px;background:linear-gradient(90deg,rgba(12,29,19,.78),rgba(12,29,19,.12)),url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1900&q=90') center/cover;display:flex;align-items:center;padding:80px 9%;color:white}
+.hero-content{max-width:620px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--lime);font-weight:700;margin-bottom:22px}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600}
+h1{font-size:clamp(43px,6vw,76px);line-height:1.08;margin-bottom:22px}
+.hero p{font-size:15px;line-height:1.8;color:#e2e8df;max-width:470px;margin-bottom:30px}
+.hero .btn{background:var(--lime);color:var(--dark)}
+section{padding:90px 8%}
+.section-head{text-align:center;max-width:620px;margin:0 auto 48px}
+.section-head .eyebrow{color:#78945c}
+h2{font-size:clamp(32px,4vw,48px);line-height:1.15;margin-bottom:14px}
+.section-head p,.about-text p{color:#68746b;font-size:14px;line-height:1.8}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{background:#fff;padding-bottom:25px}
+.service img{width:100%;height:225px;object-fit:cover;display:block}
+.service div{padding:23px}
+.service h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:10px}
+.service p{font-size:13px;line-height:1.7;color:#718075}
+.about{background:#e8ecdf;display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about img{width:100%;height:440px;object-fit:cover}
+.about-text .eyebrow{color:#78945c}
+.about-text p{margin:16px 0 25px}
+.features{display:flex;gap:30px;margin-top:30px}
+.features strong{display:block;font-family:'Playfair Display',serif;font-size:29px;color:var(--green)}
+.features span{font-size:11px;color:#68746b}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+.gallery img{width:100%;height:270px;object-fit:cover}
+.gallery img:first-child{height:100%;grid-row:span 2}
+.cta{background:var(--green);color:white;text-align:center;padding:85px 20px}
+.cta p{color:#d4dfd4;margin:15px auto 25px;font-size:14px}
+.cta .btn{background:var(--lime);color:var(--dark)}
+.contact{background:#fff}
+.contact-wrap{max-width:700px;margin:auto}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+input,select,textarea{width:100%;padding:15px;border:1px solid #dce2da;background:#fafbf8;font:13px 'DM Sans',sans-serif;border-radius:3px}
+textarea{grid-column:1/-1;min-height:120px;resize:vertical}
+form button{border:0;cursor:pointer;grid-column:1/-1}
+footer{background:#142219;color:#dce5db;padding:35px 8%;display:flex;justify-content:space-between;gap:20px;font-size:12px}
+footer span{color:#aab8a9}
+@media(max-width:760px){
+header{padding:0 5%;height:68px}
+nav{gap:13px;font-size:11px}
+nav a:nth-child(2),nav a:nth-child(3){display:none}
+header .btn{padding:11px 13px;font-size:10px}
+.hero{min-height:570px;padding:65px 7%}
+section{padding:65px 6%}
+.services{grid-template-columns:1fr}
+.service img{height:230px}
+.about{grid-template-columns:1fr;gap:30px}
+.about img{height:300px}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery img,.gallery img:first-child{height:180px;grid-row:auto}
+.gallery img:first-child{grid-column:1/-1;height:230px}
+.features{gap:20px}
+footer{flex-direction:column}
+}
+@media(max-width:390px){nav{gap:9px}.logo{font-size:17px}}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="#">GREENLINE<span>.</span></a>
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#work">Our Work</a>
+<a href="#contact">Contact</a>
+</nav>
+<a class="btn" href="#contact">GET A QUOTE</a>
+</header>
+
+<main>
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">LANDSCAPE DESIGN · LAWN CARE</div>
+<h1>Bring Your Outdoor Space to Life.</h1>
+<p>Thoughtful landscaping and reliable lawn care to make your outdoor space a place you'll love coming home to.</p>
+<a class="btn" href="#contact">LET'S GET STARTED →</a>
+</div>
+</section>
+
+<section id="services">
+<div class="section-head">
+<div class="eyebrow">WHAT WE DO</div>
+<h2>Outdoor spaces, beautifully cared for.</h2>
+<p>From a fresh lawn to a complete outdoor transformation, we help make your property look its best.</p>
+</div>
+<div class="services">
+<article class="service">
+<img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=900&q=85" alt="Beautiful landscaped garden">
+<div><h3>Landscape Design</h3><p>Beautiful garden layouts, planting and outdoor spaces designed around your property.</p></div>
+</article>
+<article class="service">
+<img src="https://images.unsplash.com/photo-1599685315640-7ec5f7a1e5c1?auto=format&fit=crop&w=900&q=85" alt="Fresh green lawn">
+<div><h3>Lawn Maintenance</h3><p>Regular mowing, edging and lawn care to keep your yard neat and healthy.</p></div>
+</article>
+<article class="service">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Modern outdoor patio">
+<div><h3>Outdoor Makeovers</h3><p>Refresh your outdoor living area with clean finishes and inviting details.</p></div>
+</article>
+</div>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1100&q=85" alt="Beautiful garden landscaping">
+<div class="about-text">
+<div class="eyebrow">A LITTLE ABOUT US</div>
+<h2>Good work. Green spaces. Happy homes.</h2>
+<p>At Greenline Outdoor Co., we believe every outdoor space deserves care and attention. Our approach is simple: listen to what you need, plan thoughtfully and deliver quality work.</p>
+<p>Whether it's routine lawn care or a fresh new look, we're here to help you enjoy your property more.</p>
+<a class="btn" href="#contact">TALK TO OUR TEAM →</a>
+<div class="features">
+<div><strong>100%</strong><span>Care in every project</span></div>
+<div><strong>Local</strong><span>Service you can trust</span></div>
+</div>
+</div>
+</section>
+
+<section id="work">
+<div class="section-head">
+<div class="eyebrow">OUR STYLE</div>
+<h2>A little inspiration for your outdoors.</h2>
+<p>Explore the kind of outdoor spaces we love creating.</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=85" alt="Garden">
+<img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=700&q=85" alt="Lawn">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=85" alt="Outdoor home">
+<img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=700&q=85" alt="Plants">
+<img src="https://images.unsplash.com/photo-1599685315640-7ec5f7a1e5c1?auto=format&fit=crop&w=700&q=85" alt="Green lawn">
+</div>
+</section>
+
+<section class="cta">
+<div class="eyebrow">READY FOR A CHANGE?</div>
+<h2>Your dream yard starts here.</h2>
+<p>Tell us what you have in mind. Let's make it happen.</p>
+<a class="btn" href="#contact">REQUEST A FREE QUOTE →</a>
+</section>
+
+<section class="contact" id="contact">
+<div class="contact-wrap">
+<div class="section-head">
+<div class="eyebrow">GET IN TOUCH</div>
+<h2>Let's talk about your yard.</h2>
+<p>Share a few details and we'll be ready to discuss your project.</p>
+</div>
+<form id="quoteForm">
+<input type="text" placeholder="Your name" required>
+<input type="email" placeholder="Email address" required>
+<input type="tel" placeholder="Phone number">
+<select required>
+<option value="">Choose a service</option>
+<option>Landscape Design</option>
+<option>Lawn Maintenance</option>
+<option>Outdoor Makeover</option>
+<option>Other</option>
+</select>
+<textarea placeholder="Tell us about your project"></textarea>
+<button class="btn" type="submit">SEND REQUEST →</button>
+</form>
+<p id="formMessage" style="font-size:12px;margin-top:15px;color:#68746b"></p>
+</div>
+</section>
+</main>
+
+<footer>
+<div><strong>GREENLINE OUTDOOR CO.</strong><br><span>Beautiful spaces begin outside.</span></div>
+<div>© 2026 Greenline Outdoor Co. <span>All rights reserved.</span></div>
+</footer>
+
+<script>
+document.getElementById("quoteForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("formMessage").textContent="Thanks for your interest! This demo form is not connected to a real inbox yet.";
+});
+</script>
+</body>
+</html>
